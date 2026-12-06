@@ -52,7 +52,7 @@ jobs:
     - name: Publish
       uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
       with:
-        name: ${{ env.artifacts_zip_name }}
+        name: artifacts-${{ matrix.os }}
         path: |
           ${{ env.publish_dir }}/
           !${{ env.publish_dir }}/*.env
